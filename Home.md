@@ -13,11 +13,11 @@ Welcome to the javascript-memo wiki!
 
 ## string
 
-const string1 = "A string primitive";
-const string2 = 'Also a string primitive';
-const string3 = `Yet another string primitive`;
+`const string1 = "A string primitive";`
+`const string2 = 'Also a string primitive';`
+`const string3 = `Yet another string primitive`;`
 
-const string4 = new String("A String object");
+`const string4 = new String("A String object");`
 
 String conversion: It's possible to use String as a more reliable toString() alternative, as it works when used on null, undefined, and on symbols. F
 
@@ -26,7 +26,7 @@ String conversion: It's possible to use String as a more reliable toString() alt
 The JavaScript Number type is a double-precision 64-bit binary format IEEE 754 value, like double in Java or C#. 
 The largest value a Number can hold is about 1.8×10308. Numbers beyond that are replaced with the special Number constant Infinity.
 
-let n = 10; let d = 10 / 3 => 3.333333;
+`let n = 10; let d = 10 / 3 => 3.333333;`
 
 ## BigInt
 ## Boolean
@@ -34,7 +34,7 @@ let n = 10; let d = 10 / 3 => 3.333333;
 ## undefined
 ## object 
 
-let o = {test:1};  typeof o > "object"
-let o = [1,2]; typeof o > "object"
+`let o = {test:1};  typeof o > "object"`
+`let o = [1,2]; typeof o > "object"`
 
 ## symbol 
