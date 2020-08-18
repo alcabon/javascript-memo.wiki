@@ -13,11 +13,11 @@ Welcome to the javascript-memo wiki!
 
 ## string
 
-`const string1 = "A string primitive";`
+`const string1 = "A string primitive";
 const string2 = 'Also a string primitive';
-const string3 = \`Yet another string primitive\`;`
+const string3 = \`Yet another string primitive\`;
 
-`const string4 = new String("A String object");`
+const string4 = new String("A String object");`
 
 String conversion: It's possible to use String as a more reliable toString() alternative, as it works when used on null, undefined, and on symbols. F
 
